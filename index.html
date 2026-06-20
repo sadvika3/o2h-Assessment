@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang= en>
+<head>
+  <meta charset=UTF-8 />
+  <meta name=viewport content=width=device-width initial-scale=1.0 />
+  <title>Task Manager</title>
+  <link rel=stylesheet href=style.css />
+</head>
+<body>
+  <div class=page>
+    <header class=hero>
+      <div>
+        <span class=eyebrow>Task Manager</span>
+        <h1>Stay on top of your work</h1>
+        <p>Create, edit, and delete tasks with a clean, responsive interface.</p>
+      </div>
+      <div class=hero-note>Backend API: <a href=http://localhost:5000/tasks target=_blank>/tasks</a></div>
+    </header>
+
+    <main class=layout>
+      <section class=card form-card>
+        <h2>Add a new task</h2>
+        <form id=task-form>
+          <label>
+            Title
+            <input type=text id=title placeholder=Enter task title required />
+          </label>
+          <label>
+            Description
+            <textarea id=description rows=4 placeholder=Enter task details required></textarea>
+          </label>
+          <label>
+            Status
+            <select id=status>
+              <option value=Pending>Pending</option>
+              <option value=In Progress>In Progress</option>
+              <option value=Completed>Completed</option>
+            </select>
+          </label>
+          <button type=submit class=primary-button>Create Task</button>
+        </form>
+      </section>
+
+      <section class=card tasks-card>
+        <div class=tasks-header>
+          <h2>My tasks</h2>
+          <span id=task-count>0 tasks</span>
+        </div>
+        <div id=task-list class=task-list></div>
+      </section>
+    </main>
+  </div>
+
+  <script src=app.js></script>
+</body>
+</html>
